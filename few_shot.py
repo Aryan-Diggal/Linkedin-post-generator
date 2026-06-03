@@ -4,6 +4,7 @@ import json
 
 
 class FewShotPosts:
+    """Class to manage few-shot examples."""
     def __init__(self, file_path="data/processed_posts.json"):
         self.df = None
         self.unique_tags = None
