@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 import streamlit as st
 
 # Check if running in a local machine or Streamlit cloud
+# Check environment
 if 'STREAMLIT_RUNTIME' in os.environ:
     # Running on Streamlit Server, fetch secrets from Streamlit's secrets
     groq_api_key = st.secrets["GROQ_API_KEY"]
