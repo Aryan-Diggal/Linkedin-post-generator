@@ -3,6 +3,7 @@ import os
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 import streamlit as st
+# UI framework
 
 # Check if running in a local machine or Streamlit cloud
 # Check environment
