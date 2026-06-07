@@ -36,6 +36,7 @@ class FewShotPosts:
             return "Long"
 
     def get_tags(self):
+        """Returns unique tags."""
         return self.unique_tags
 
 
