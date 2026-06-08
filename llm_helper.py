@@ -9,7 +9,7 @@ import streamlit as st
 # Check environment
 if 'STREAMLIT_RUNTIME' in os.environ:
     # Running on Streamlit Server, fetch secrets from Streamlit's secrets
-    groq_api_key = st.secrets["GROQ_API_KEY"]
+    groq_api_key = st.secrets["GROQ_API_KEY"]  # fetch from secrets
 else:
     # Running locally, load secrets from .env file
     load_dotenv()
