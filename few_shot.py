@@ -28,6 +28,7 @@ class FewShotPosts:
         return df_filtered.to_dict(orient='records')
 
     def categorize_length(self, line_count):
+        """Categorize post length."""
         if line_count < 5:
             return "Short"
         elif 5 <= line_count <= 10:
