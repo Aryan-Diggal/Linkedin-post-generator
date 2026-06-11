@@ -1,5 +1,7 @@
 # ✨ LLM-based-post-generator ✨
 
+> A smart tool to generate LinkedIn posts based on an influencer's style.
+
 ## Vibe Check: What's This?
 This tool is your LinkedIn content bestie! It analyzes an influencer's LinkedIn posts and helps create fire new content that matches their unique style. No more staring at a blank screen wondering what to post!
 
