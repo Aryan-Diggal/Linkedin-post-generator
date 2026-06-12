@@ -67,7 +67,7 @@ Imagine: Your fave LinkedIn creator needs fresh content but doesn't have the men
 - Uses similar past posts for style guidance
 - Generates a new post that sounds authentically like the original creator
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Step 1: API Setup
 Grab your API key from [Groq](https://console.groq.com/keys) and update the `.env` file with your `GROQ_API_KEY`.
