@@ -20,6 +20,7 @@ class FewShotPosts:
             self.unique_tags = list(set(all_tags))
 
     def get_filtered_posts(self, length, language, tag):
+        """Filter posts based on length, language, and tag."""
         df_filtered = self.df[
             (self.df['tags'].apply(lambda tags: tag in tags)) &  # Tags contain 'Influencer'
             (self.df['language'] == language) &  # Language is 'English'
