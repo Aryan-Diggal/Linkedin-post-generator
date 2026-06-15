@@ -69,7 +69,7 @@ Imagine: Your fave LinkedIn creator needs fresh content but doesn't have the men
 
 ## 🚀 Getting Started
 
-### Step 1: API Setup
+### Step 1: API Key Setup
 Grab your API key from [Groq](https://console.groq.com/keys) and update the `.env` file with your `GROQ_API_KEY`.
 
 ### Step 2: Install the Dependencies
