@@ -77,7 +77,7 @@ Grab your API key from [Groq](https://console.groq.com/keys) and update the `.en
 pip install -r requirements.txt
 ```
 
-### Step 3: Launch the App
+### Step 3: Launch the Application
 ```bash
 streamlit run main.py
 ```
