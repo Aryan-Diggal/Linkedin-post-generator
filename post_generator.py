@@ -1,4 +1,5 @@
-from llm_helper import llm
+from llm_helper # Core post generation logic
+import llm
 from few_shot import FewShotPosts
 
 few_shot = FewShotPosts()
